@@ -1,0 +1,177 @@
+/* ===============================
+   GLOBAL BACKGROUND & RESET
+================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  /* Background with overlay */
+  background: url("image.png") no-repeat center center/cover;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);  /* dark overlay */
+  z-index: -1;
+}
+
+/* ===============================
+   HEADER
+================================= */
+header {
+  width: 100%;
+  background: #d32f2f; /* RedBus red */
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.3);
+}
+
+header .logo h1 {
+  font-size: 22px;
+  margin: 0;
+}
+
+header nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===============================
+   MAIN (Auth Box Centered)
+================================= */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 10px;
+}
+
+.auth-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 360px;
+  max-width: 95%;
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.4);
+  text-align: center;
+}
+
+/* ===============================
+   TABS (Login / Register Switch)
+================================= */
+.tab-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.tab-buttons button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  background: #f1f1f1;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.tab-buttons button.active {
+  background: #d32f2f;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+/* ===============================
+   FORMS
+================================= */
+.form {
+  display: none;
+  flex-direction: column;
+}
+.form.active {
+  display: flex;
+}
+.form h2 {
+  color: #333;
+  margin-bottom: 15px;
+}
+.form input {
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+.btn {
+  padding: 12px;
+  background: #d32f2f;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #b71c1c;
+}
+.note {
+  margin-top: 12px;
+  font-size: 13px;
+}
+.note a {
+  color: #d32f2f;
+  text-decoration: none;
+}
+.note a:hover {
+  text-decoration: underline;
+}
+
+/* ===============================
+   FOOTER
+================================= */
+footer {
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+  margin-top: auto;
+}
+
+/* ===============================
+   RESPONSIVE DESIGN
+================================= */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 10px;
+  }
+  header nav {
+    margin-top: 8px;
+  }
+}

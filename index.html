@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track&Go - Punjab & Chandigarh Bus Service</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+  <header>
+    <h1>Track&Go</h1>
+    <ul>
+      <li><a href="#home">Home </a></li>
+      <li><a href="#about">About </a></li>
+      <li><a href="#service">Service</a></li>
+      <li><a href="register.html">Register/Sign in </a></li>
+    </ul>
+  </header>
+
+  <div id="notification-bar" class="notification-bar">
+    🚍 Welcome to Track&Go! Stay tuned for live bus updates.
+    <span class="close-btn" onclick="this.parentElement.style.display='none';">&times;</span>
+  </div>
+
+  <main>
+    <section class="search-section">
+      <form id="bus-search-form">
+        <div class="form-group">
+          <label for="origin">Leaving From</label>
+          <input type="text" id="origin" placeholder="e.g., Chandigarh" required>
+        </div>
+        <div class="form-group">
+          <label for="destination">Going To</label>
+          <input type="text" id="destination" placeholder="e.g., Amritsar" required>
+        </div>
+        <div class="form-group">
+          <label for="date">Travel Date</label>
+          <input type="date" id="date" required>
+        </div>
+        <button type="submit">Search Buses</button>
+      </form>
+    </section>
+
+    <section class="results-section" id="bus-results">
+      <h2>Available Buses</h2>
+      <div id="bus-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>Track&Go</h3>
+        <p>Your trusted travel partner across Punjab & Chandigarh.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#register">Register / Sign In</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Contact Us</h4>
+        <p>Email: support@trackgo.com</p>
+        <p>Phone: +91 98765 43210</p>
+      </div>
+      <div class="footer-section">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#">🌐</a>
+          <a href="#">📘</a>
+          <a href="#">📸</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Track&Go. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
